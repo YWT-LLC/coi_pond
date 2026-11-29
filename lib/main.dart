@@ -8,7 +8,7 @@ import './utils/export.dart';
 
 import 'package:open_ui/open_ui.dart';
 import 'package:presents/firebase_options.dart';
-import 'package:presents/services/export.dart' show Presenter;
+import 'package:presents/models/export.dart' show Presenter;
 
 import 'package:flutter/services.dart';
 import 'package:provider/provider.dart';
