@@ -9,8 +9,6 @@ import 'package:open_ui/open_ui.dart';
 import 'package:provider/provider.dart';
 import 'package:material_ui/material_ui.dart';
 
-// TODO: safe area
-
 class SettingsHubScreen extends StatelessWidget {
   final int? target;
   final bool? secondary;
@@ -24,6 +22,7 @@ class SettingsHubScreen extends StatelessWidget {
         config,
         body: EzScreen(
           config,
+          safeArea: true,
           child: EzSettingsHub(
             config,
             pages: <EzSettingsSection>[
